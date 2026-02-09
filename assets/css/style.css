@@ -1,0 +1,120 @@
+﻿/* ===== Global ===== */
+body {
+    margin: 0;
+    background-color: #f5f6fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== Layout ===== */
+.wrapper {
+    display: flex;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #0f172a, #1e293b);
+    padding: 25px 15px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;          /* fills circle */
+    object-position: center top;/* face upar rahe */
+    border: 3px solid #ffffff;
+    background: transparent;    /* 🔥 white gone */
+}
+/* Username */
+.sidebar h6 {
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* Menu */
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 12px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.sidebar-menu a i {
+    font-size: 18px;
+}
+
+/* Hover */
+.sidebar-menu a:hover {
+    background: #334155;
+    color: #ffffff;
+}
+
+/* Logout */
+.sidebar-menu .logout {
+    color: #f87171;
+}
+
+.sidebar-menu .logout:hover {
+    background: rgba(248, 113, 113, 0.2);
+}
+
+/* ===== Content ===== */
+.content {
+    flex: 1;
+    padding: 30px;
+    background: #f5f6fa;
+}
+
+/* ===== Cards ===== */
+.card-box {
+    border-radius: 14px;
+    border: none;
+}
+
+.card-box h6 {
+    color: #64748b;
+}
+
+.card-box h3 {
+    font-weight: 700;
+}
+
+/* ===== Table ===== */
+.table th {
+    background: #f1f5f9;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    border-radius: 8px;
+}
+
+/* ===== Quote ===== */
+.alert-info {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    border: none;
+    color: #1e3a8a;
+    font-weight: 500;
+}
